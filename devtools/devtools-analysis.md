@@ -16,3 +16,10 @@ Local Storage key `cart-contents` contains product IDs. Manual edits persisted o
 
 ## Performance
 One trace: LCP marker timestamp 1277.3 ms (navigation-relative timing unverified), CLS 0, INP unavailable. Browser extensions may influence results. No general performance conclusion can be drawn.
+
+## Additional recorded observations
+
+- Elements: changing the visible button label to `Buy now` did not prevent its normal action. This was a local DOM edit, not a server-side change.
+- Network: the monitoring endpoint returned an Unauthorized request response. Its expected configuration is unknown; this is not a confirmed defect.
+- Application: setting `cart-contents` to `[0,1,2,3,4,5]` displayed six products after refresh. An empty array cleared the cart. These experiments involved manually altered client state and do not establish a security vulnerability.
+- Performance: INP was not measured. The single trace cannot establish field Core Web Vitals compliance.

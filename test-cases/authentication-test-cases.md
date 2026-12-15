@@ -4,10 +4,11 @@ Environment: macOS Tahoe 26.5.2; Apple M1; Chrome 158.0.8127.89 (tester-reported
 
 ## TC-001 — Successful login
 
-Priority: High. Preconditions: logged out.
+**Priority:** High  
+**Preconditions:** Logged out.
 
 1. Open https://www.saucedemo.com/.
-2. Enter username `standard_user` and password `secret_sauce` (leave empty where indicated).
+2. Enter username `standard_user` and password `secret_sauce`.
 3. Click Login.
 
 - Expected: Authentication succeeds; catalog opens
@@ -17,10 +18,11 @@ Priority: High. Preconditions: logged out.
 
 ## TC-002 — Invalid password
 
-Priority: High. Preconditions: logged out.
+**Priority:** High  
+**Preconditions:** Logged out.
 
 1. Open https://www.saucedemo.com/.
-2. Enter username `standard_user` and password `notvalid` (leave empty where indicated).
+2. Enter username `standard_user` and password `notvalid`.
 3. Click Login.
 
 - Expected: Login denied; error displayed
@@ -30,10 +32,11 @@ Priority: High. Preconditions: logged out.
 
 ## TC-003 — Empty credentials
 
-Priority: High. Preconditions: logged out.
+**Priority:** High  
+**Preconditions:** Logged out.
 
 1. Open https://www.saucedemo.com/.
-2. Enter username `(empty)` and password `(empty)` (leave empty where indicated).
+2. Leave both username and password fields empty.
 3. Click Login.
 
 - Expected: Username required error
@@ -43,10 +46,11 @@ Priority: High. Preconditions: logged out.
 
 ## TC-004 — Locked account
 
-Priority: High. Preconditions: logged out.
+**Priority:** High  
+**Preconditions:** Logged out.
 
 1. Open https://www.saucedemo.com/.
-2. Enter username `locked_out_user` and password `secret_sauce` (leave empty where indicated).
+2. Enter username `locked_out_user` and password `secret_sauce`.
 3. Click Login.
 
 - Expected: Locked account error
@@ -56,13 +60,16 @@ Priority: High. Preconditions: logged out.
 
 ## TC-005 — Login using Enter
 
-Priority: Low. Preconditions: logged out.
+**Priority:** Low  
+**Preconditions:** Logged out.
 
 1. Open https://www.saucedemo.com/.
-2. Enter username `standard_user` and password `secret_sauce` (leave empty where indicated).
+2. Enter username `standard_user` and password `secret_sauce`.
 3. Press Enter.
 
 - Expected: Authentication succeeds; catalog opens
 - Actual: Authenticated and redirected to catalog
 - Result: PASS (tester-reported)
 - Executed: 2026-12-15 12:24 KST
+
+TC-001: catalog redirect was not separately recorded; the original reported status is retained.
